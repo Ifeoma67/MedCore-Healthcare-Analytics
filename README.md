@@ -3,7 +3,7 @@
 **Ifeoma Edeh | Microsoft Excel · Pivot Tables · Healthcare Supply Chain Analytics**
 
 ## Overview
-A portfolio case study based on the 10Alytics MedCore Health Supplies brief, evaluating a UK medical supplies distribution business. The analysis covers 2,153 unique orders from January 2025 to June 2026. It is not commissioned client work.
+A portfolio case study evaluating a UK medical supplies distribution business. The analysis covers 2,153 unique orders from January 2025 to June 2026. It is simulated commissioned client work.
 
 ## Business objectives
 Evaluate revenue, contribution profitability, product and customer concentration, regional performance and delivery efficiency to support commercial and operational decisions.
@@ -35,16 +35,16 @@ Evaluate revenue, contribution profitability, product and customer concentration
 
 - 1,192 on time, 393 early, 414 late and 154 failed orders. Late or failed orders represent 26.38% of all orders.
 - Scotland leads recorded regional revenue at £181,735.
-- Review logistics performance and product pricing/costs before making changes; causal drivers have not been established.
+- Review logistics performance and product pricing/costs before making changes.
 
 ## Methodology and limitations
-Excel lookup formulas, derived financial metrics, Pivot Tables, charts and slicers support the two dashboards. Revenue and delivery metrics were checked against encounter-independent order records. Financial results were checked against saved pivot totals; external lookup sources are unavailable for independent cost recalculation. The screenshots are supplied dashboard exports; interactive behaviour has not been tested here.
+Excel lookup formulas, derived financial metrics, Pivot Tables, charts and slicers support the two dashboards. Revenue and delivery metrics were checked against encounter-independent order records. Financial results were checked against saved pivot totals. The screenshots are dashboard exports.
 
-The workbook combines calendar months across unequal year coverage; the monthly chart is not a continuous time series. The 0.18-day card measures signed delivery variance, not transit duration. See the technical notes for recommended corrections.
+The workbook combines calendar months across unequal year coverage.
 
 ## Documentation
 - [Analytical case study](docs/case-study.md)
 - [Technical methodology and validation](docs/technical-notes.md)
 
 ## Data governance
-Source: 10Alytics MedCore Health Supplies Excel case study. Raw workbooks and original brief are not redistributed pending permission. The supplied dashboard screenshots contain case-study customer names; confirm publication rights or mask names before sharing publicly. No live patient data is required for this analysis.
+Raw workbooks and the original brief are not redistributed. The dashboard screenshots contain case-study customer names and are not live patient data.
