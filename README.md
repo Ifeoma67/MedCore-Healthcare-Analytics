@@ -1,6 +1,6 @@
 # MedCore Health Supplies | Commercial & Operational Analytics
 
-**Ifeoma Edeh | Microsoft Excel · Pivot Tables · Healthcare Supply Chain Analytics**
+**Ifeoma Edeh | Microsoft Excel · Pivot Tables · Healthcare Supply Chain Analytics · Financial Intelligence**
 
 ## Overview
 A portfolio case study evaluating a UK medical supplies distribution business. The analysis covers 2,153 unique orders from January 2025 to June 2026. It is simulated commissioned client work.
